@@ -8714,10 +8714,58 @@ window.MI_REMOTE = {
       "advertiser": "PTARMIGAN MEDIA LTD",
       "domain": "fidelity.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/13077779996226469974",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14817209810345893638",
+      "firstShown": "2026-02-01",
+      "lastShown": "2026-12-14",
+      "variants": 169,
+      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR10993796528799219713"
+    },
+    {
+      "competitor": "Fidelity",
+      "color": "var(--c-a)",
+      "advertiser": "PTARMIGAN MEDIA LTD",
+      "domain": "fidelity.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/2954887691763302398",
+      "firstShown": "2026-01-28",
+      "lastShown": "2026-12-14",
+      "variants": 150,
+      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR10286182593560838145"
+    },
+    {
+      "competitor": "Fidelity",
+      "color": "var(--c-a)",
+      "advertiser": "PTARMIGAN MEDIA LTD",
+      "domain": "fidelity.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/1372949554558491086",
+      "firstShown": "2026-01-28",
+      "lastShown": "2026-12-14",
+      "variants": 238,
+      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR06921575857496522753"
+    },
+    {
+      "competitor": "Fidelity",
+      "color": "var(--c-a)",
+      "advertiser": "PTARMIGAN MEDIA LTD",
+      "domain": "fidelity.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/9165684437103792133",
+      "firstShown": "2026-12-12",
+      "lastShown": "2026-12-14",
+      "variants": 4,
+      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR14367566560409681921"
+    },
+    {
+      "competitor": "Fidelity",
+      "color": "var(--c-a)",
+      "advertiser": "PTARMIGAN MEDIA LTD",
+      "domain": "fidelity.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14193171038291758677",
       "firstShown": "2026-04-22",
-      "lastShown": "2026-12-07",
-      "variants": 181,
+      "lastShown": "2026-12-14",
+      "variants": 188,
       "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR16795876713778118657"
     },
     {
@@ -8726,59 +8774,11 @@ window.MI_REMOTE = {
       "advertiser": "PTARMIGAN MEDIA LTD",
       "domain": "fidelity.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/11993216253436485140",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/1982213920270822574",
       "firstShown": "2026-01-28",
-      "lastShown": "2026-12-06",
-      "variants": 264,
-      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR07499696666199457793"
-    },
-    {
-      "competitor": "Fidelity",
-      "color": "var(--c-a)",
-      "advertiser": "PTARMIGAN MEDIA LTD",
-      "domain": "fidelity.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16015499548300578720",
-      "firstShown": "2026-01-28",
-      "lastShown": "2026-12-06",
-      "variants": 200,
-      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR14451267879506542593"
-    },
-    {
-      "competitor": "Fidelity",
-      "color": "var(--c-a)",
-      "advertiser": "PTARMIGAN MEDIA LTD",
-      "domain": "fidelity.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2357094007067989916",
-      "firstShown": "2026-05-26",
-      "lastShown": "2026-12-06",
-      "variants": 151,
-      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR00622667496532475905"
-    },
-    {
-      "competitor": "Fidelity",
-      "color": "var(--c-a)",
-      "advertiser": "PTARMIGAN MEDIA LTD",
-      "domain": "fidelity.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1343646634368770016",
-      "firstShown": "2026-01-28",
-      "lastShown": "2026-12-06",
-      "variants": 242,
-      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR09383356003807920129"
-    },
-    {
-      "competitor": "Fidelity",
-      "color": "var(--c-a)",
-      "advertiser": "PTARMIGAN MEDIA LTD",
-      "domain": "fidelity.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/14817209810345893638",
-      "firstShown": "2026-02-01",
-      "lastShown": "2026-12-06",
-      "variants": 161,
-      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR10993796528799219713"
+      "lastShown": "2026-12-14",
+      "variants": 169,
+      "preview": "https://adstransparency.google.com/advertiser/AR09239578838248194049/creative/CR18009592484027432961"
     },
     {
       "competitor": "Perpetual",
@@ -8786,7 +8786,7 @@ window.MI_REMOTE = {
       "advertiser": "PERPETUAL INVESTMENT MANAGEMENT LIMITED",
       "domain": "perpetual.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2851213784562811501",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/1639867870838051897",
       "firstShown": "2026-10-12",
       "lastShown": "2026-11-30",
       "variants": 47,
@@ -8858,47 +8858,11 @@ window.MI_REMOTE = {
       "advertiser": "Vanguard Investments Australia ltd",
       "domain": "vanguard.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/17254530192845665526",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/2633841161781694745",
       "firstShown": "2024-11-13",
-      "lastShown": "2026-12-07",
-      "variants": 753,
+      "lastShown": "2026-12-14",
+      "variants": 760,
       "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR05518069820353937409"
-    },
-    {
-      "competitor": "Vanguard AU",
-      "color": "var(--c-c)",
-      "advertiser": "Vanguard Investments Australia ltd",
-      "domain": "vanguard.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/15416098420597968408",
-      "firstShown": "2025-03-27",
-      "lastShown": "2026-12-07",
-      "variants": 621,
-      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR12875608214426615809"
-    },
-    {
-      "competitor": "Vanguard AU",
-      "color": "var(--c-c)",
-      "advertiser": "Vanguard Investments Australia ltd",
-      "domain": "vanguard.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16527601116749200639",
-      "firstShown": "2025-03-27",
-      "lastShown": "2026-12-07",
-      "variants": 621,
-      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR02062478703249588225"
-    },
-    {
-      "competitor": "Vanguard AU",
-      "color": "var(--c-c)",
-      "advertiser": "Vanguard Investments Australia ltd",
-      "domain": "vanguard.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/9107922199905179802",
-      "firstShown": "2026-03-18",
-      "lastShown": "2026-12-07",
-      "variants": 203,
-      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR15127163584343179265"
     },
     {
       "competitor": "Vanguard AU",
@@ -8908,8 +8872,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/15183045566932867186",
       "firstShown": "2026-03-23",
-      "lastShown": "2026-12-07",
-      "variants": 260,
+      "lastShown": "2026-12-14",
+      "variants": 267,
       "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR05572763780737138689"
     },
     {
@@ -8918,23 +8882,47 @@ window.MI_REMOTE = {
       "advertiser": "Vanguard Investments Australia ltd",
       "domain": "vanguard.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/10684931148844728438",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15416098420597968408",
       "firstShown": "2025-03-27",
-      "lastShown": "2026-12-07",
-      "variants": 621,
+      "lastShown": "2026-12-14",
+      "variants": 628,
+      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR12875608214426615809"
+    },
+    {
+      "competitor": "Vanguard AU",
+      "color": "var(--c-c)",
+      "advertiser": "Vanguard Investments Australia ltd",
+      "domain": "vanguard.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/17103724840260009404",
+      "firstShown": "2025-03-27",
+      "lastShown": "2026-12-14",
+      "variants": 628,
+      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR02062478703249588225"
+    },
+    {
+      "competitor": "Vanguard AU",
+      "color": "var(--c-c)",
+      "advertiser": "Vanguard Investments Australia ltd",
+      "domain": "vanguard.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/4310190934841399807",
+      "firstShown": "2025-03-27",
+      "lastShown": "2026-12-14",
+      "variants": 628,
       "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR16682899772310290433"
     },
     {
-      "competitor": "UBS",
-      "color": "var(--c-d)",
-      "advertiser": "UBS Business Solutions AG",
-      "domain": "ubs.com",
+      "competitor": "Vanguard AU",
+      "color": "var(--c-c)",
+      "advertiser": "Vanguard Investments Australia ltd",
+      "domain": "vanguard.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/11015707396182872592",
-      "firstShown": "2026-05-15",
-      "lastShown": "2026-12-07",
-      "variants": 206,
-      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR11280461750148792321"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/9107922199905179802",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-12-14",
+      "variants": 203,
+      "preview": "https://adstransparency.google.com/advertiser/AR10426908872051523585/creative/CR15127163584343179265"
     },
     {
       "competitor": "UBS",
@@ -8942,23 +8930,23 @@ window.MI_REMOTE = {
       "advertiser": "UBS Business Solutions AG",
       "domain": "ubs.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/14664525499209955940",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/3975880990377380170",
+      "firstShown": "2026-05-16",
+      "lastShown": "2026-12-14",
+      "variants": 200,
+      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR05553857850096222209"
+    },
+    {
+      "competitor": "UBS",
+      "color": "var(--c-d)",
+      "advertiser": "UBS Business Solutions AG",
+      "domain": "ubs.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14237110742246749114",
       "firstShown": "2025-07-31",
-      "lastShown": "2026-12-07",
-      "variants": 481,
+      "lastShown": "2026-12-14",
+      "variants": 488,
       "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR14363957147203534849"
-    },
-    {
-      "competitor": "UBS",
-      "color": "var(--c-d)",
-      "advertiser": "UBS Business Solutions AG",
-      "domain": "ubs.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/5035618419611807450",
-      "firstShown": "2026-05-18",
-      "lastShown": "2026-12-07",
-      "variants": 195,
-      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR07688894648512675841"
     },
     {
       "competitor": "UBS",
@@ -8968,8 +8956,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/13017777827436612856",
       "firstShown": "2025-07-31",
-      "lastShown": "2026-12-07",
-      "variants": 480,
+      "lastShown": "2026-12-14",
+      "variants": 487,
       "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR02031255287440080897"
     },
     {
@@ -8978,11 +8966,11 @@ window.MI_REMOTE = {
       "advertiser": "UBS Business Solutions AG",
       "domain": "ubs.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/4758356817869802841",
-      "firstShown": "2025-07-31",
-      "lastShown": "2026-12-07",
-      "variants": 469,
-      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR14523039368593014785"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/11015707396182872592",
+      "firstShown": "2026-05-15",
+      "lastShown": "2026-12-14",
+      "variants": 213,
+      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR11280461750148792321"
     },
     {
       "competitor": "UBS",
@@ -8992,21 +8980,21 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/9907231544595146863",
       "firstShown": "2026-07-15",
-      "lastShown": "2026-12-07",
-      "variants": 132,
+      "lastShown": "2026-12-14",
+      "variants": 140,
       "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR06789104909875675137"
     },
     {
-      "competitor": "BetaShares",
-      "color": "var(--c-us)",
-      "advertiser": "BetaShares Capital Ltd",
-      "domain": "betashares.com.au",
+      "competitor": "UBS",
+      "color": "var(--c-d)",
+      "advertiser": "UBS Business Solutions AG",
+      "domain": "ubs.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/12402128118565911151",
-      "firstShown": "2026-10-22",
-      "lastShown": "2026-12-07",
-      "variants": 48,
-      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR01305072791241883649"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/4758356817869802841",
+      "firstShown": "2025-07-31",
+      "lastShown": "2026-12-14",
+      "variants": 476,
+      "preview": "https://adstransparency.google.com/advertiser/AR15402754928304717825/creative/CR14523039368593014785"
     },
     {
       "competitor": "BetaShares",
@@ -9014,11 +9002,11 @@ window.MI_REMOTE = {
       "advertiser": "BetaShares Capital Ltd",
       "domain": "betashares.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/12912058323221424762",
-      "firstShown": "2026-03-11",
-      "lastShown": "2026-12-07",
-      "variants": 273,
-      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR15193720321707343873"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/10958131539592990297",
+      "firstShown": "2026-11-26",
+      "lastShown": "2026-12-15",
+      "variants": 20,
+      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR03384951180101681153"
     },
     {
       "competitor": "BetaShares",
@@ -9028,8 +9016,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/1388556338111750058",
       "firstShown": "2026-10-07",
-      "lastShown": "2026-12-07",
-      "variants": 63,
+      "lastShown": "2026-12-14",
+      "variants": 70,
       "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR14598702458826915841"
     },
     {
@@ -9038,11 +9026,11 @@ window.MI_REMOTE = {
       "advertiser": "BetaShares Capital Ltd",
       "domain": "betashares.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/10770102597896823577",
-      "firstShown": "2026-09-29",
-      "lastShown": "2026-12-07",
-      "variants": 71,
-      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR02362277685482225665"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/8610944279788841690",
+      "firstShown": "2026-11-26",
+      "lastShown": "2026-12-14",
+      "variants": 20,
+      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR17745142036123615233"
     },
     {
       "competitor": "BetaShares",
@@ -9050,10 +9038,22 @@ window.MI_REMOTE = {
       "advertiser": "BetaShares Capital Ltd",
       "domain": "betashares.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/17507951156426969105",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/12912058323221424762",
+      "firstShown": "2026-03-11",
+      "lastShown": "2026-12-14",
+      "variants": 280,
+      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR15193720321707343873"
+    },
+    {
+      "competitor": "BetaShares",
+      "color": "var(--c-us)",
+      "advertiser": "BetaShares Capital Ltd",
+      "domain": "betashares.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/2312699400159821737",
       "firstShown": "2026-11-26",
-      "lastShown": "2026-12-07",
-      "variants": 13,
+      "lastShown": "2026-12-14",
+      "variants": 20,
       "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR12770635322472005633"
     },
     {
@@ -9062,11 +9062,11 @@ window.MI_REMOTE = {
       "advertiser": "BetaShares Capital Ltd",
       "domain": "betashares.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/15215592074195675839",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/3300688255741655601",
       "firstShown": "2026-11-26",
-      "lastShown": "2026-12-07",
-      "variants": 13,
-      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR04042448138395451393"
+      "lastShown": "2026-12-14",
+      "variants": 20,
+      "preview": "https://adstransparency.google.com/advertiser/AR10698904349133766657/creative/CR08052903606568878081"
     },
     {
       "competitor": "BlackRock / iShares",
@@ -9074,23 +9074,11 @@ window.MI_REMOTE = {
       "advertiser": "BlackRock Investment Management (Australia) Limited",
       "domain": "blackrock.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6350778735161119643",
-      "firstShown": "2026-06-10",
-      "lastShown": "2026-12-07",
-      "variants": 172,
-      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR07573605081904316417"
-    },
-    {
-      "competitor": "BlackRock / iShares",
-      "color": "var(--c-muted)",
-      "advertiser": "BlackRock Investment Management (Australia) Limited",
-      "domain": "blackrock.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16751450966106641635",
-      "firstShown": "2025-12-08",
-      "lastShown": "2026-12-07",
-      "variants": 352,
-      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR12231016078079164417"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/11343748890385490192",
+      "firstShown": "2025-05-22",
+      "lastShown": "2026-12-14",
+      "variants": 351,
+      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR17400799879344685057"
     },
     {
       "competitor": "BlackRock / iShares",
@@ -9100,9 +9088,33 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/5706931066863968716",
       "firstShown": "2025-05-23",
-      "lastShown": "2026-12-07",
-      "variants": 563,
+      "lastShown": "2026-12-14",
+      "variants": 570,
       "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR04309736262601801729"
+    },
+    {
+      "competitor": "BlackRock / iShares",
+      "color": "var(--c-muted)",
+      "advertiser": "BlackRock Investment Management (Australia) Limited",
+      "domain": "blackrock.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/6594728012854308328",
+      "firstShown": "2026-05-13",
+      "lastShown": "2026-12-14",
+      "variants": 215,
+      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR03803241858990080001"
+    },
+    {
+      "competitor": "BlackRock / iShares",
+      "color": "var(--c-muted)",
+      "advertiser": "BlackRock Investment Management (Australia) Limited",
+      "domain": "blackrock.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/16751450966106641635",
+      "firstShown": "2025-12-08",
+      "lastShown": "2026-12-14",
+      "variants": 359,
+      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR12231016078079164417"
     },
     {
       "competitor": "BlackRock / iShares",
@@ -9112,8 +9124,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/6452453952300373834",
       "firstShown": "2025-12-08",
-      "lastShown": "2026-12-07",
-      "variants": 262,
+      "lastShown": "2026-12-14",
+      "variants": 269,
       "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR08247133606925828097"
     },
     {
@@ -9122,23 +9134,11 @@ window.MI_REMOTE = {
       "advertiser": "BlackRock Investment Management (Australia) Limited",
       "domain": "blackrock.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1787839300999897888",
-      "firstShown": "2026-05-13",
-      "lastShown": "2026-12-07",
-      "variants": 208,
-      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR03803241858990080001"
-    },
-    {
-      "competitor": "BlackRock / iShares",
-      "color": "var(--c-muted)",
-      "advertiser": "BlackRock Investment Management (Australia) Limited",
-      "domain": "blackrock.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/7595922619351562463",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/8675842182176353006",
       "firstShown": "2025-05-23",
-      "lastShown": "2026-12-07",
-      "variants": 257,
-      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR09655317731037151233"
+      "lastShown": "2026-12-14",
+      "variants": 253,
+      "preview": "https://adstransparency.google.com/advertiser/AR05832621465492520961/creative/CR16270196974723006465"
     },
     {
       "competitor": "Colonial First State",
@@ -9206,58 +9206,10 @@ window.MI_REMOTE = {
       "advertiser": "Havas Media Australia PTY Ltd",
       "domain": "ausbil.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/11566729642132992333",
-      "firstShown": "2026-10-01",
-      "lastShown": "2026-12-07",
-      "variants": 45,
-      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR11637253651319226369"
-    },
-    {
-      "competitor": "Ausbil",
-      "color": "var(--c-b)",
-      "advertiser": "Havas Media Australia PTY Ltd",
-      "domain": "ausbil.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/7464717006287727173",
-      "firstShown": "2026-10-01",
-      "lastShown": "2026-12-07",
-      "variants": 67,
-      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR09507774506224058369"
-    },
-    {
-      "competitor": "Ausbil",
-      "color": "var(--c-b)",
-      "advertiser": "Havas Media Australia PTY Ltd",
-      "domain": "ausbil.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/4398006756091929917",
-      "firstShown": "2026-10-01",
-      "lastShown": "2026-12-07",
-      "variants": 67,
-      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR16783541189746884609"
-    },
-    {
-      "competitor": "Ausbil",
-      "color": "var(--c-b)",
-      "advertiser": "Havas Media Australia PTY Ltd",
-      "domain": "ausbil.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/872839338773981154",
-      "firstShown": "2026-10-01",
-      "lastShown": "2026-12-07",
-      "variants": 68,
-      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR13948526048950878209"
-    },
-    {
-      "competitor": "Ausbil",
-      "color": "var(--c-b)",
-      "advertiser": "Havas Media Australia PTY Ltd",
-      "domain": "ausbil.com.au",
-      "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/8705110870422190411",
       "firstShown": "2026-10-01",
-      "lastShown": "2026-12-07",
-      "variants": 68,
+      "lastShown": "2026-12-14",
+      "variants": 76,
       "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR13010655824597483521"
     },
     {
@@ -9268,21 +9220,57 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/12001755365798699645",
       "firstShown": "2026-10-02",
-      "lastShown": "2026-12-07",
-      "variants": 66,
+      "lastShown": "2026-12-14",
+      "variants": 74,
       "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR03989676390625574913"
     },
     {
-      "competitor": "Alphinity",
-      "color": "var(--c-c)",
-      "advertiser": "Alphinity Investment Management Pty Ltd",
-      "domain": "alphinity.com.au",
+      "competitor": "Ausbil",
+      "color": "var(--c-b)",
+      "advertiser": "Havas Media Australia PTY Ltd",
+      "domain": "ausbil.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/44904959256224386",
-      "firstShown": "2024-10-03",
-      "lastShown": "2026-12-07",
-      "variants": 718,
-      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR07124083574092857345"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/1661529546567909406",
+      "firstShown": "2026-10-01",
+      "lastShown": "2026-12-14",
+      "variants": 75,
+      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR16783541189746884609"
+    },
+    {
+      "competitor": "Ausbil",
+      "color": "var(--c-b)",
+      "advertiser": "Havas Media Australia PTY Ltd",
+      "domain": "ausbil.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/872839338773981154",
+      "firstShown": "2026-10-01",
+      "lastShown": "2026-12-14",
+      "variants": 76,
+      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR13948526048950878209"
+    },
+    {
+      "competitor": "Ausbil",
+      "color": "var(--c-b)",
+      "advertiser": "Havas Media Australia PTY Ltd",
+      "domain": "ausbil.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15650253426073207828",
+      "firstShown": "2026-10-01",
+      "lastShown": "2026-12-14",
+      "variants": 75,
+      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR09507774506224058369"
+    },
+    {
+      "competitor": "Ausbil",
+      "color": "var(--c-b)",
+      "advertiser": "Havas Media Australia PTY Ltd",
+      "domain": "ausbil.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/11566729642132992333",
+      "firstShown": "2026-10-01",
+      "lastShown": "2026-12-13",
+      "variants": 48,
+      "preview": "https://adstransparency.google.com/advertiser/AR16068739016853291009/creative/CR11637253651319226369"
     },
     {
       "competitor": "Alphinity",
@@ -9292,8 +9280,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/12067095430741013591",
       "firstShown": "2024-10-03",
-      "lastShown": "2026-12-07",
-      "variants": 716,
+      "lastShown": "2026-12-14",
+      "variants": 723,
       "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR06069652472811487233"
     },
     {
@@ -9302,11 +9290,23 @@ window.MI_REMOTE = {
       "advertiser": "Alphinity Investment Management Pty Ltd",
       "domain": "alphinity.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1792370494137203963",
-      "firstShown": "2025-02-10",
-      "lastShown": "2026-12-07",
-      "variants": 620,
-      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR13411878621279158273"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/16395189468616450021",
+      "firstShown": "2024-10-04",
+      "lastShown": "2026-12-14",
+      "variants": 717,
+      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR00917415614404886529"
+    },
+    {
+      "competitor": "Alphinity",
+      "color": "var(--c-c)",
+      "advertiser": "Alphinity Investment Management Pty Ltd",
+      "domain": "alphinity.com.au",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/12074985692829568494",
+      "firstShown": "2024-10-03",
+      "lastShown": "2026-12-14",
+      "variants": 706,
+      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR08631521162599333889"
     },
     {
       "competitor": "Alphinity",
@@ -9316,8 +9316,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/1569251440150498036",
       "firstShown": "2025-02-10",
-      "lastShown": "2026-12-07",
-      "variants": 635,
+      "lastShown": "2026-12-14",
+      "variants": 642,
       "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR10277045935401861121"
     },
     {
@@ -9326,10 +9326,10 @@ window.MI_REMOTE = {
       "advertiser": "Alphinity Investment Management Pty Ltd",
       "domain": "alphinity.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/3797928229248530386",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/3243484538322108484",
       "firstShown": "2024-10-03",
-      "lastShown": "2026-12-07",
-      "variants": 717,
+      "lastShown": "2026-12-14",
+      "variants": 724,
       "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR13151312747956273153"
     },
     {
@@ -9338,11 +9338,11 @@ window.MI_REMOTE = {
       "advertiser": "Alphinity Investment Management Pty Ltd",
       "domain": "alphinity.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/11416500141855253001",
-      "firstShown": "2025-02-10",
-      "lastShown": "2026-12-07",
-      "variants": 635,
-      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR06713786447817605121"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/13499426776808218501",
+      "firstShown": "2024-10-03",
+      "lastShown": "2026-12-14",
+      "variants": 693,
+      "preview": "https://adstransparency.google.com/advertiser/AR10693849559173431297/creative/CR08556005260894666753"
     },
     {
       "competitor": "Fisher Investments",
@@ -9350,34 +9350,10 @@ window.MI_REMOTE = {
       "advertiser": "Fisher Investments",
       "domain": "fisherinvestments.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/493047491662078166",
-      "firstShown": "2026-06-02",
-      "lastShown": "2026-12-07",
-      "variants": 133,
-      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR05228724187224342529"
-    },
-    {
-      "competitor": "Fisher Investments",
-      "color": "var(--c-d)",
-      "advertiser": "Fisher Investments",
-      "domain": "fisherinvestments.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16291843042124598322",
-      "firstShown": "2026-02-10",
-      "lastShown": "2026-12-07",
-      "variants": 178,
-      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR13577790553633849345"
-    },
-    {
-      "competitor": "Fisher Investments",
-      "color": "var(--c-d)",
-      "advertiser": "Fisher Investments",
-      "domain": "fisherinvestments.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1961820194023111493",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15145127405509877674",
       "firstShown": "2026-10-22",
-      "lastShown": "2026-12-07",
-      "variants": 47,
+      "lastShown": "2026-12-15",
+      "variants": 54,
       "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR09265558966572679169"
     },
     {
@@ -9386,11 +9362,11 @@ window.MI_REMOTE = {
       "advertiser": "Fisher Investments",
       "domain": "fisherinvestments.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/10393503631927597713",
-      "firstShown": "2026-10-22",
-      "lastShown": "2026-12-07",
-      "variants": 47,
-      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR04121549341359865857"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/502054010301215125",
+      "firstShown": "2026-01-15",
+      "lastShown": "2026-12-15",
+      "variants": 226,
+      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR14410398482546294785"
     },
     {
       "competitor": "Fisher Investments",
@@ -9398,11 +9374,23 @@ window.MI_REMOTE = {
       "advertiser": "Fisher Investments",
       "domain": "fisherinvestments.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/5706500841568198812",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/11825322392671481016",
+      "firstShown": "2026-06-01",
+      "lastShown": "2026-12-14",
+      "variants": 102,
+      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR08686230962821922817"
+    },
+    {
+      "competitor": "Fisher Investments",
+      "color": "var(--c-d)",
+      "advertiser": "Fisher Investments",
+      "domain": "fisherinvestments.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/2428849620041451990",
       "firstShown": "2026-09-02",
-      "lastShown": "2026-12-07",
-      "variants": 97,
-      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR15416359228624863233"
+      "lastShown": "2026-12-14",
+      "variants": 103,
+      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR06369044429583417345"
     },
     {
       "competitor": "Fisher Investments",
@@ -9412,9 +9400,21 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/17340700761783515608",
       "firstShown": "2026-05-02",
-      "lastShown": "2026-12-07",
-      "variants": 167,
+      "lastShown": "2026-12-14",
+      "variants": 174,
       "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR02072629867043618817"
+    },
+    {
+      "competitor": "Fisher Investments",
+      "color": "var(--c-d)",
+      "advertiser": "Fisher Investments",
+      "domain": "fisherinvestments.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14111403687118391417",
+      "firstShown": "2026-06-19",
+      "lastShown": "2026-12-14",
+      "variants": 97,
+      "preview": "https://adstransparency.google.com/advertiser/AR08703699960614354945/creative/CR16131483515475722241"
     },
     {
       "competitor": "Federated Hermes",
@@ -9424,8 +9424,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/16962956246789784693",
       "firstShown": "2024-02-09",
-      "lastShown": "2026-12-07",
-      "variants": 766,
+      "lastShown": "2026-12-13",
+      "variants": 771,
       "preview": "https://adstransparency.google.com/advertiser/AR08169647414743924737/creative/CR14981905136102670337"
     },
     {
@@ -9458,11 +9458,11 @@ window.MI_REMOTE = {
       "advertiser": "Investment Markets (AUST) Pty Ltd",
       "domain": "investmentmarkets.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6345335615151612303",
-      "firstShown": "2026-07-15",
-      "lastShown": "2026-12-07",
-      "variants": 146,
-      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR12576973426029232129"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/5253302905657003794",
+      "firstShown": "2025-10-27",
+      "lastShown": "2026-12-14",
+      "variants": 411,
+      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR13146085085562273793"
     },
     {
       "competitor": "InvestmentMarkets",
@@ -9472,33 +9472,9 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/18261509502097901288",
       "firstShown": "2025-03-24",
-      "lastShown": "2026-12-07",
-      "variants": 620,
+      "lastShown": "2026-12-14",
+      "variants": 627,
       "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR11722365102668644353"
-    },
-    {
-      "competitor": "InvestmentMarkets",
-      "color": "var(--c-muted)",
-      "advertiser": "Investment Markets (AUST) Pty Ltd",
-      "domain": "investmentmarkets.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/11781454040251539080",
-      "firstShown": "2025-10-27",
-      "lastShown": "2026-12-07",
-      "variants": 404,
-      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR00135542003856310273"
-    },
-    {
-      "competitor": "InvestmentMarkets",
-      "color": "var(--c-muted)",
-      "advertiser": "Investment Markets (AUST) Pty Ltd",
-      "domain": "investmentmarkets.com.au",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1718618597239736103",
-      "firstShown": "2025-10-27",
-      "lastShown": "2026-12-07",
-      "variants": 404,
-      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR13146085085562273793"
     },
     {
       "competitor": "InvestmentMarkets",
@@ -9508,8 +9484,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/17143176225356198495",
       "firstShown": "2026-09-15",
-      "lastShown": "2026-12-07",
-      "variants": 84,
+      "lastShown": "2026-12-14",
+      "variants": 91,
       "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR04428837277677912065"
     },
     {
@@ -9518,47 +9494,35 @@ window.MI_REMOTE = {
       "advertiser": "Investment Markets (AUST) Pty Ltd",
       "domain": "investmentmarkets.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16665149717012627302",
-      "firstShown": "2026-09-15",
-      "lastShown": "2026-12-07",
-      "variants": 84,
-      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR11195093296546316289"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15880737457800974101",
+      "firstShown": "2026-07-28",
+      "lastShown": "2026-12-14",
+      "variants": 141,
+      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR14256546706689622017"
     },
     {
-      "competitor": "J.P. Morgan",
-      "color": "var(--c-a)",
-      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
-      "domain": "jpmorgan.com",
+      "competitor": "InvestmentMarkets",
+      "color": "var(--c-muted)",
+      "advertiser": "Investment Markets (AUST) Pty Ltd",
+      "domain": "investmentmarkets.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6087339245602318840",
-      "firstShown": "2026-08-27",
-      "lastShown": "2026-12-07",
-      "variants": 104,
-      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR03358363099156447233"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/6291345732481246304",
+      "firstShown": "2026-07-28",
+      "lastShown": "2026-12-14",
+      "variants": 141,
+      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR05150590417053417473"
     },
     {
-      "competitor": "J.P. Morgan",
-      "color": "var(--c-a)",
-      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
-      "domain": "jpmorgan.com",
+      "competitor": "InvestmentMarkets",
+      "color": "var(--c-muted)",
+      "advertiser": "Investment Markets (AUST) Pty Ltd",
+      "domain": "investmentmarkets.com.au",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16860412781065313558",
-      "firstShown": "2026-08-26",
-      "lastShown": "2026-12-07",
-      "variants": 104,
-      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR03040731782078005249"
-    },
-    {
-      "competitor": "J.P. Morgan",
-      "color": "var(--c-a)",
-      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
-      "domain": "jpmorgan.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2608376851100940162",
-      "firstShown": "2025-03-26",
-      "lastShown": "2026-12-07",
-      "variants": 620,
-      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR06929784132704665601"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/18256350668406224734",
+      "firstShown": "2026-07-28",
+      "lastShown": "2026-12-14",
+      "variants": 141,
+      "preview": "https://adstransparency.google.com/advertiser/AR18024266145304936449/creative/CR17291032773095587841"
     },
     {
       "competitor": "J.P. Morgan",
@@ -9568,8 +9532,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/6313919826334814851",
       "firstShown": "2026-05-20",
-      "lastShown": "2026-12-07",
-      "variants": 193,
+      "lastShown": "2026-12-15",
+      "variants": 200,
       "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR13041606286645395457"
     },
     {
@@ -9578,11 +9542,11 @@ window.MI_REMOTE = {
       "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
       "domain": "jpmorgan.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/4394192244434889728",
-      "firstShown": "2026-05-19",
-      "lastShown": "2026-12-07",
-      "variants": 203,
-      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR14790251162640580609"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/6087339245602318840",
+      "firstShown": "2026-08-27",
+      "lastShown": "2026-12-14",
+      "variants": 111,
+      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR03358363099156447233"
     },
     {
       "competitor": "J.P. Morgan",
@@ -9590,11 +9554,47 @@ window.MI_REMOTE = {
       "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
       "domain": "jpmorgan.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6377228704693730857",
-      "firstShown": "2026-01-07",
-      "lastShown": "2026-12-07",
-      "variants": 334,
-      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR11274232810619011073"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/17048200334893260156",
+      "firstShown": "2025-03-26",
+      "lastShown": "2026-12-14",
+      "variants": 547,
+      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR02805508629573140481"
+    },
+    {
+      "competitor": "J.P. Morgan",
+      "color": "var(--c-a)",
+      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "domain": "jpmorgan.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/11575511453681651640",
+      "firstShown": "2025-03-26",
+      "lastShown": "2026-12-14",
+      "variants": 552,
+      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR03395622155197612033"
+    },
+    {
+      "competitor": "J.P. Morgan",
+      "color": "var(--c-a)",
+      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "domain": "jpmorgan.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/12057340808820818919",
+      "firstShown": "2026-08-26",
+      "lastShown": "2026-12-14",
+      "variants": 111,
+      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR03040731782078005249"
+    },
+    {
+      "competitor": "J.P. Morgan",
+      "color": "var(--c-a)",
+      "advertiser": "JPMorgan Asset Management (Asia Pacific) Limited",
+      "domain": "jpmorgan.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/12277919008766917111",
+      "firstShown": "2026-09-27",
+      "lastShown": "2026-12-14",
+      "variants": 79,
+      "preview": "https://adstransparency.google.com/advertiser/AR06119098266626818049/creative/CR01739529692672688129"
     },
     {
       "competitor": "KKR",
@@ -9602,23 +9602,11 @@ window.MI_REMOTE = {
       "advertiser": "KKR & Co. Inc.",
       "domain": "kkr.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/4140421601416267063",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/12618218951323376472",
       "firstShown": "2026-10-06",
-      "lastShown": "2026-12-07",
-      "variants": 53,
+      "lastShown": "2026-12-14",
+      "variants": 60,
       "preview": "https://adstransparency.google.com/advertiser/AR01080501604307697665/creative/CR11546827616027672577"
-    },
-    {
-      "competitor": "Macquarie",
-      "color": "var(--c-c)",
-      "advertiser": "Macquarie Investment Management Australia Limited",
-      "domain": "macquarie.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/7090312127586610350",
-      "firstShown": "2024-02-08",
-      "lastShown": "2026-12-07",
-      "variants": 809,
-      "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR05835499789365542913"
     },
     {
       "competitor": "Macquarie",
@@ -9628,8 +9616,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/3341241117895379588",
       "firstShown": "2024-07-01",
-      "lastShown": "2026-12-07",
-      "variants": 754,
+      "lastShown": "2026-12-14",
+      "variants": 761,
       "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR17934040667806236673"
     },
     {
@@ -9640,8 +9628,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/6546201200252951563",
       "firstShown": "2025-03-24",
-      "lastShown": "2026-12-07",
-      "variants": 489,
+      "lastShown": "2026-12-14",
+      "variants": 496,
       "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR08946411431549468673"
     },
     {
@@ -9652,21 +9640,21 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/14426807381318111352",
       "firstShown": "2025-03-24",
-      "lastShown": "2026-12-07",
-      "variants": 494,
+      "lastShown": "2026-12-14",
+      "variants": 501,
       "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR00066679109572362241"
     },
     {
       "competitor": "Macquarie",
       "color": "var(--c-c)",
-      "advertiser": "MACQUARIE (DERRIMUT) PTY LIMITED",
+      "advertiser": "Macquarie Investment Management Australia Limited",
       "domain": "macquarie.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/1344255762142565245",
-      "firstShown": "2026-08-02",
-      "lastShown": "2026-12-07",
-      "variants": 101,
-      "preview": "https://adstransparency.google.com/advertiser/AR02096945987598680065/creative/CR05828826638548205569"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/7981243826507620875",
+      "firstShown": "2024-02-06",
+      "lastShown": "2026-12-14",
+      "variants": 906,
+      "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR17189200429947289601"
     },
     {
       "competitor": "Macquarie",
@@ -9674,11 +9662,23 @@ window.MI_REMOTE = {
       "advertiser": "MACQUARIE (DERRIMUT) PTY LIMITED",
       "domain": "macquarie.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/3205387635342690309",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/9165791508225422354",
       "firstShown": "2026-08-02",
-      "lastShown": "2026-12-07",
-      "variants": 113,
-      "preview": "https://adstransparency.google.com/advertiser/AR02096945987598680065/creative/CR13114254558945607681"
+      "lastShown": "2026-12-14",
+      "variants": 120,
+      "preview": "https://adstransparency.google.com/advertiser/AR02096945987598680065/creative/CR14888704320009666561"
+    },
+    {
+      "competitor": "Macquarie",
+      "color": "var(--c-c)",
+      "advertiser": "Macquarie Investment Management Australia Limited",
+      "domain": "macquarie.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/18329994196621602242",
+      "firstShown": "2024-02-06",
+      "lastShown": "2026-12-14",
+      "variants": 906,
+      "preview": "https://adstransparency.google.com/advertiser/AR18115816053278769153/creative/CR01225628600779145217"
     },
     {
       "competitor": "Remara",
@@ -9686,10 +9686,10 @@ window.MI_REMOTE = {
       "advertiser": "Remara Capital Pty Ltd",
       "domain": "remara.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2209515617328290413",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14176406043344645666",
       "firstShown": "2026-08-05",
-      "lastShown": "2026-12-07",
-      "variants": 126,
+      "lastShown": "2026-12-14",
+      "variants": 133,
       "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR12175814409611902977"
     },
     {
@@ -9700,8 +9700,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/66031239461602687",
       "firstShown": "2026-08-04",
-      "lastShown": "2026-12-07",
-      "variants": 111,
+      "lastShown": "2026-12-14",
+      "variants": 118,
       "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR10945100258316648449"
     },
     {
@@ -9710,10 +9710,10 @@ window.MI_REMOTE = {
       "advertiser": "Remara Capital Pty Ltd",
       "domain": "remara.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2628674998259319759",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/7990989475749643535",
       "firstShown": "2026-08-04",
-      "lastShown": "2026-12-07",
-      "variants": 111,
+      "lastShown": "2026-12-14",
+      "variants": 118,
       "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR14558491291374583809"
     },
     {
@@ -9722,11 +9722,11 @@ window.MI_REMOTE = {
       "advertiser": "Remara Capital Pty Ltd",
       "domain": "remara.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6984571235278413136",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15131873058357119722",
       "firstShown": "2026-08-05",
-      "lastShown": "2026-12-07",
-      "variants": 124,
-      "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR08869372938168565761"
+      "lastShown": "2026-12-14",
+      "variants": 133,
+      "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR14976384874766663681"
     },
     {
       "competitor": "Remara",
@@ -9734,11 +9734,11 @@ window.MI_REMOTE = {
       "advertiser": "Remara Capital Pty Ltd",
       "domain": "remara.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/14660574791112032339",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/5321902923714203634",
       "firstShown": "2026-08-05",
-      "lastShown": "2026-12-07",
-      "variants": 125,
-      "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR14976384874766663681"
+      "lastShown": "2026-12-14",
+      "variants": 132,
+      "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR08869372938168565761"
     },
     {
       "competitor": "Remara",
@@ -9748,8 +9748,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/13580900067784523747",
       "firstShown": "2026-08-04",
-      "lastShown": "2026-12-07",
-      "variants": 125,
+      "lastShown": "2026-12-14",
+      "variants": 133,
       "preview": "https://adstransparency.google.com/advertiser/AR00295805805108658177/creative/CR03539726442646470657"
     },
     {
@@ -9760,8 +9760,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/10488070973463572286",
       "firstShown": "2025-02-14",
-      "lastShown": "2026-12-07",
-      "variants": 532,
+      "lastShown": "2026-12-14",
+      "variants": 538,
       "preview": "https://adstransparency.google.com/advertiser/AR01652962350489141249/creative/CR00208453849709543425"
     },
     {
@@ -9772,8 +9772,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://s0.2mdn.net//8701942/9ecdb2fc-7f19-4e23-8ced-4f040278f3d3.png",
       "firstShown": "2026-07-22",
-      "lastShown": "2026-12-07",
-      "variants": 108,
+      "lastShown": "2026-12-14",
+      "variants": 115,
       "preview": "https://adstransparency.google.com/advertiser/AR13681980344201379841/creative/CR14972077537964851201"
     },
     {
@@ -9827,38 +9827,14 @@ window.MI_REMOTE = {
     {
       "competitor": "S&P Global",
       "color": "var(--c-muted)",
-      "advertiser": "S&P Global Inc.",
+      "advertiser": "PLATTS (U.K) LIMITED",
       "domain": "spglobal.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/9302712488128291233",
-      "firstShown": "2022-05-14",
-      "lastShown": "2026-12-07",
-      "variants": 962,
-      "preview": "https://adstransparency.google.com/advertiser/AR00948387053073072129/creative/CR04313853469791354881"
-    },
-    {
-      "competitor": "S&P Global",
-      "color": "var(--c-muted)",
-      "advertiser": "S&P Global Market Intelligence Inc.",
-      "domain": "spglobal.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/2855780883963614010",
-      "firstShown": "2024-01-31",
-      "lastShown": "2026-12-07",
-      "variants": 969,
-      "preview": "https://adstransparency.google.com/advertiser/AR18373764401732780033/creative/CR00809408474084540417"
-    },
-    {
-      "competitor": "S&P Global",
-      "color": "var(--c-muted)",
-      "advertiser": "S&P Global Market Intelligence Inc.",
-      "domain": "spglobal.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16186424420086817717",
-      "firstShown": "2023-04-21",
-      "lastShown": "2026-12-07",
-      "variants": 1123,
-      "preview": "https://adstransparency.google.com/advertiser/AR18373764401732780033/creative/CR16611222042359889921"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/5872458743107713782",
+      "firstShown": "2026-06-11",
+      "lastShown": "2026-12-14",
+      "variants": 187,
+      "preview": "https://adstransparency.google.com/advertiser/AR04893078609075372033/creative/CR13946792978107334657"
     },
     {
       "competitor": "S&P Global",
@@ -9866,11 +9842,35 @@ window.MI_REMOTE = {
       "advertiser": "S&P Global Inc.",
       "domain": "spglobal.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/8538488241919004835",
-      "firstShown": "2026-04-10",
-      "lastShown": "2026-12-07",
-      "variants": 242,
-      "preview": "https://adstransparency.google.com/advertiser/AR00948387053073072129/creative/CR00390654703232352257"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/18345034096507367265",
+      "firstShown": "2022-04-01",
+      "lastShown": "2026-12-14",
+      "variants": 1389,
+      "preview": "https://adstransparency.google.com/advertiser/AR00948387053073072129/creative/CR05130139148589465601"
+    },
+    {
+      "competitor": "S&P Global",
+      "color": "var(--c-muted)",
+      "advertiser": "S&P Global Market Intelligence Inc.",
+      "domain": "spglobal.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/7363124775007726506",
+      "firstShown": "2022-10-14",
+      "lastShown": "2026-12-14",
+      "variants": 1371,
+      "preview": "https://adstransparency.google.com/advertiser/AR18373764401732780033/creative/CR13726575359002935297"
+    },
+    {
+      "competitor": "S&P Global",
+      "color": "var(--c-muted)",
+      "advertiser": "S&P Global Inc.",
+      "domain": "spglobal.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/16250630871785163286",
+      "firstShown": "2022-05-13",
+      "lastShown": "2026-12-14",
+      "variants": 1388,
+      "preview": "https://adstransparency.google.com/advertiser/AR00948387053073072129/creative/CR09337373113274335233"
     },
     {
       "competitor": "S&P Global",
@@ -9878,10 +9878,10 @@ window.MI_REMOTE = {
       "advertiser": "PLATTS (U.K) LIMITED",
       "domain": "spglobal.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/13607609425832160072",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/269896136533403715",
       "firstShown": "2025-11-07",
-      "lastShown": "2026-12-07",
-      "variants": 393,
+      "lastShown": "2026-12-14",
+      "variants": 400,
       "preview": "https://adstransparency.google.com/advertiser/AR04893078609075372033/creative/CR11415808925698621441"
     },
     {
@@ -9890,11 +9890,11 @@ window.MI_REMOTE = {
       "advertiser": "PLATTS (U.K) LIMITED",
       "domain": "spglobal.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/5872458743107713782",
-      "firstShown": "2026-06-11",
-      "lastShown": "2026-12-07",
-      "variants": 180,
-      "preview": "https://adstransparency.google.com/advertiser/AR04893078609075372033/creative/CR13946792978107334657"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/14380933607682373130",
+      "firstShown": "2021-10-25",
+      "lastShown": "2026-12-14",
+      "variants": 1781,
+      "preview": "https://adstransparency.google.com/advertiser/AR04893078609075372033/creative/CR05885315757822181377"
     },
     {
       "competitor": "Schroders",
@@ -9904,8 +9904,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://s0.2mdn.net//8701942/9ecdb2fc-7f19-4e23-8ced-4f040278f3d3.png",
       "firstShown": "2026-07-22",
-      "lastShown": "2026-12-07",
-      "variants": 108,
+      "lastShown": "2026-12-14",
+      "variants": 115,
       "preview": "https://adstransparency.google.com/advertiser/AR13681980344201379841/creative/CR14972077537964851201"
     },
     {
@@ -9962,10 +9962,58 @@ window.MI_REMOTE = {
       "advertiser": "Fundamental Media Ltd",
       "domain": "troweprice.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/12729264866782213680",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/13743723692739780701",
+      "firstShown": "2026-02-17",
+      "lastShown": "2026-12-14",
+      "variants": 232,
+      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR08979531839924338689"
+    },
+    {
+      "competitor": "T. Rowe Price",
+      "color": "var(--c-b)",
+      "advertiser": "Fundamental Media Ltd",
+      "domain": "troweprice.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/13933855287437311118",
+      "firstShown": "2026-03-05",
+      "lastShown": "2026-12-14",
+      "variants": 164,
+      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR06796815578762838017"
+    },
+    {
+      "competitor": "T. Rowe Price",
+      "color": "var(--c-b)",
+      "advertiser": "Fundamental Media Ltd",
+      "domain": "troweprice.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/7155107034650099771",
+      "firstShown": "2026-02-17",
+      "lastShown": "2026-12-14",
+      "variants": 231,
+      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR10855473636697964545"
+    },
+    {
+      "competitor": "T. Rowe Price",
+      "color": "var(--c-b)",
+      "advertiser": "Fundamental Media Ltd",
+      "domain": "troweprice.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/6892751644343218149",
+      "firstShown": "2026-02-17",
+      "lastShown": "2026-12-14",
+      "variants": 225,
+      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR07812377294734884865"
+    },
+    {
+      "competitor": "T. Rowe Price",
+      "color": "var(--c-b)",
+      "advertiser": "Fundamental Media Ltd",
+      "domain": "troweprice.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/9883082973358868176",
       "firstShown": "2026-07-02",
-      "lastShown": "2026-12-06",
-      "variants": 114,
+      "lastShown": "2026-12-14",
+      "variants": 120,
       "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR14227656076597133313"
     },
     {
@@ -9976,57 +10024,9 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/7625135400345756225",
       "firstShown": "2026-02-17",
-      "lastShown": "2026-12-06",
-      "variants": 226,
+      "lastShown": "2026-12-14",
+      "variants": 231,
       "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR04088437376890699777"
-    },
-    {
-      "competitor": "T. Rowe Price",
-      "color": "var(--c-b)",
-      "advertiser": "Fundamental Media Ltd",
-      "domain": "troweprice.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/13933855287437311118",
-      "firstShown": "2026-03-05",
-      "lastShown": "2026-12-06",
-      "variants": 157,
-      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR06796815578762838017"
-    },
-    {
-      "competitor": "T. Rowe Price",
-      "color": "var(--c-b)",
-      "advertiser": "Fundamental Media Ltd",
-      "domain": "troweprice.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6892751644343218149",
-      "firstShown": "2026-02-17",
-      "lastShown": "2026-12-06",
-      "variants": 219,
-      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR07812377294734884865"
-    },
-    {
-      "competitor": "T. Rowe Price",
-      "color": "var(--c-b)",
-      "advertiser": "Fundamental Media Ltd",
-      "domain": "troweprice.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/16705171300440255838",
-      "firstShown": "2026-02-17",
-      "lastShown": "2026-12-06",
-      "variants": 225,
-      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR10855473636697964545"
-    },
-    {
-      "competitor": "T. Rowe Price",
-      "color": "var(--c-b)",
-      "advertiser": "Fundamental Media Ltd",
-      "domain": "troweprice.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/12567926740814927625",
-      "firstShown": "2026-02-17",
-      "lastShown": "2026-12-06",
-      "variants": 226,
-      "preview": "https://adstransparency.google.com/advertiser/AR03752725544576221185/creative/CR08979531839924338689"
     },
     {
       "competitor": "Ardian",
@@ -10070,11 +10070,11 @@ window.MI_REMOTE = {
       "advertiser": "EQT PARTNERS LIMITED",
       "domain": "eqtgroup.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/6611940810193582975",
-      "firstShown": "2026-07-06",
-      "lastShown": "2026-12-07",
-      "variants": 155,
-      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR04825228571159035905"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/13121035078025662069",
+      "firstShown": "2026-11-20",
+      "lastShown": "2026-12-14",
+      "variants": 24,
+      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR04268702342624313345"
     },
     {
       "competitor": "EQT",
@@ -10082,11 +10082,11 @@ window.MI_REMOTE = {
       "advertiser": "EQT PARTNERS LIMITED",
       "domain": "eqtgroup.com",
       "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/13121035078025662069",
-      "firstShown": "2026-11-20",
-      "lastShown": "2026-12-07",
-      "variants": 17,
-      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR04268702342624313345"
+      "image": "https://tpc.googlesyndication.com/archive/simgad/6611940810193582975",
+      "firstShown": "2026-07-06",
+      "lastShown": "2026-12-14",
+      "variants": 162,
+      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR04825228571159035905"
     },
     {
       "competitor": "EQT",
@@ -10096,8 +10096,8 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/11909432754333361755",
       "firstShown": "2026-07-07",
-      "lastShown": "2026-12-07",
-      "variants": 152,
+      "lastShown": "2026-12-14",
+      "variants": 159,
       "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR11899296306197168129"
     },
     {
@@ -10108,9 +10108,21 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/18390341396370271904",
       "firstShown": "2026-11-20",
-      "lastShown": "2026-12-07",
-      "variants": 18,
+      "lastShown": "2026-12-14",
+      "variants": 25,
       "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR00167567951484944385"
+    },
+    {
+      "competitor": "EQT",
+      "color": "var(--c-d)",
+      "advertiser": "EQT PARTNERS LIMITED",
+      "domain": "eqtgroup.com",
+      "format": "Image",
+      "image": "https://tpc.googlesyndication.com/archive/simgad/15809769377905973693",
+      "firstShown": "2026-07-07",
+      "lastShown": "2026-12-14",
+      "variants": 158,
+      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR02697957382851395585"
     },
     {
       "competitor": "EQT",
@@ -10120,38 +10132,26 @@ window.MI_REMOTE = {
       "format": "Image",
       "image": "https://tpc.googlesyndication.com/archive/simgad/7895967246867361529",
       "firstShown": "2026-07-07",
-      "lastShown": "2026-12-07",
-      "variants": 153,
+      "lastShown": "2026-12-14",
+      "variants": 161,
       "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR14238054570377871361"
-    },
-    {
-      "competitor": "EQT",
-      "color": "var(--c-d)",
-      "advertiser": "EQT PARTNERS LIMITED",
-      "domain": "eqtgroup.com",
-      "format": "Image",
-      "image": "https://tpc.googlesyndication.com/archive/simgad/18373945435292264152",
-      "firstShown": "2026-07-10",
-      "lastShown": "2026-12-07",
-      "variants": 147,
-      "preview": "https://adstransparency.google.com/advertiser/AR00159149712505569281/creative/CR16236844114128142337"
     }
   ],
   "AD_SOV": {
     "q1": [
+      {
+        "name": "S&P Global",
+        "v": 34,
+        "color": "var(--c-muted)"
+      },
       {
         "name": "Alphinity",
         "v": 33,
         "color": "var(--c-c)"
       },
       {
-        "name": "S&P Global",
-        "v": 32,
-        "color": "var(--c-muted)"
-      },
-      {
         "name": "BlackRock / iShares",
-        "v": 30,
+        "v": 31,
         "color": "var(--c-muted)"
       },
       {
@@ -10190,9 +10190,9 @@ window.MI_REMOTE = {
         "color": "var(--c-a)"
       },
       {
-        "name": "BetaShares",
-        "v": 10,
-        "color": "var(--c-us)"
+        "name": "Fisher Investments",
+        "v": 11,
+        "color": "var(--c-d)"
       },
       {
         "name": "InvestmentMarkets",
@@ -10200,9 +10200,9 @@ window.MI_REMOTE = {
         "color": "var(--c-muted)"
       },
       {
-        "name": "Fisher Investments",
+        "name": "BetaShares",
         "v": 9,
-        "color": "var(--c-d)"
+        "color": "var(--c-us)"
       },
       {
         "name": "EQT",
@@ -10227,12 +10227,12 @@ window.MI_REMOTE = {
     ],
     "q2": [
       {
-        "name": "BlackRock / iShares",
-        "v": 38,
+        "name": "S&P Global",
+        "v": 39,
         "color": "var(--c-muted)"
       },
       {
-        "name": "S&P Global",
+        "name": "BlackRock / iShares",
         "v": 38,
         "color": "var(--c-muted)"
       },
@@ -10258,7 +10258,7 @@ window.MI_REMOTE = {
       },
       {
         "name": "Fisher Investments",
-        "v": 19,
+        "v": 17,
         "color": "var(--c-d)"
       },
       {
@@ -10278,7 +10278,7 @@ window.MI_REMOTE = {
       },
       {
         "name": "BetaShares",
-        "v": 12,
+        "v": 10,
         "color": "var(--c-us)"
       },
       {
